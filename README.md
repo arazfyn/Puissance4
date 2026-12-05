@@ -11,6 +11,7 @@ Table des matières
 7. Lancer le jeu
 8. Ce que j'ai appris
 9. Améliorations possibles
+
 1. Aperçu
 ```
 Grille(6x7) :
@@ -28,6 +29,7 @@ Fin de la partie.
 2. Contexte
 [Projet réalisé dans le cadre du cours de … à … / projet personnel], [seul·e / en équipe].
 L'objectif était de concevoir un jeu complet en programmation orientée objet, en séparant clairement les règles du jeu de l'affichage, et de valider le tout par des tests unitaires.
+
 3. Fonctionnalités
 Grille de 6 lignes × 7 colonnes (dimensions centralisées dans `Config`)
 Deux joueurs, Jaune et Rouge, le premier joueur étant tiré au sort
@@ -65,16 +67,19 @@ src/
     └── Puissance4Test.java            # 10 tests sur le déroulement d'une partie
 ```
 Détection de la victoire : après chaque coup, seule la position du dernier jeton est analysée. Le programme compte les jetons de même couleur de part et d'autre de cette position dans les quatre directions. Il n'a donc jamais besoin de parcourir toute la grille.
+
 5. Tests
 74 tests unitaires avec JUnit 5 couvrent l'insertion des jetons, les quatre types d'alignement, les bords de la grille, le match nul, l'abandon, l'alternance des joueurs et les cas d'erreur.
 ```bash
 mvn test
 ```
+
 6. Technologies
 Java 25
 Maven (gestion du projet et des dépendances)
 JUnit 5 (tests unitaires)
 Sérialisation Java (`ObjectOutputStream` / `ObjectInputStream`) pour la sauvegarde
+
 7. Lancer le jeu
 Prérequis : Java 25 et Maven.
 ```bash
@@ -84,6 +89,8 @@ mvn compile
 java -cp target/classes view.MainView
 ```
 Avec IntelliJ IDEA, ouvre le projet puis lance la classe `view.MainView`.
+
+
 8. Ce que j'ai appris
 Concevoir un programme en classes aux responsabilités claires et séparer le métier de l'affichage
 Écrire un algorithme de détection d'alignement efficace dans quatre directions
