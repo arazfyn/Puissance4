@@ -33,7 +33,7 @@ Fin de la partie.
 
 ## 2. Contexte
 
-[Projet réalisé dans le cadre du cours de … à … / projet personnel], [seul·e / en équipe].
+Projet réalisé dans le cadre du cours de Novembre 2025 à Décembre 2025 , seule.
 L'objectif était de concevoir un jeu complet en programmation orientée objet, en séparant clairement les règles du jeu de l'affichage, et de valider le tout par des tests unitaires.
 
 ## 3. Fonctionnalités
